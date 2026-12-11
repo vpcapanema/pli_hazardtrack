@@ -360,7 +360,8 @@ footer.footer {
     line-height: 0;
 }
 
-.access-app-icon svg {
+.access-app-icon svg,
+.access-app-icon img {
     width: 100%;
     height: 100%;
     display: block;
@@ -1446,7 +1447,8 @@ body.access-page footer.footer { padding: 16px 24px; color: var(--t-muted); back
 }
 .admin-sidebar .sidebar-brand-head { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 1em; white-space: nowrap; }
 .admin-sidebar .sidebar-brand-icon { flex-shrink: 0; display: inline-flex; width: 1.08em; height: 1.08em; color: var(--pli-verde); line-height: 0; }
-.admin-sidebar .sidebar-brand-icon svg { width: 100%; height: 100%; display: block; }
+.admin-sidebar .sidebar-brand-icon svg,
+.admin-sidebar .sidebar-brand-icon img { width: 100%; height: 100%; display: block; object-fit: contain; }
 .admin-sidebar .sidebar-brand-name { font-family: "Poppins", "Inter", sans-serif; font-size: 1em; font-weight: 700; letter-spacing: -0.3px; line-height: 1.1; color: #fff; }
 .admin-sidebar .sidebar-brand-sub { margin-top: 0.28rem; font-size: 0.49em; font-weight: 500; line-height: 1.2; color: rgba(255, 255, 255, 0.72); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 /* Rodape da sidebar: so o credito. */
